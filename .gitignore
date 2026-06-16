@@ -1,0 +1,22 @@
+# Build output
+Debug/
+Release/
+
+# Compiled object and dependency files
+*.o
+*.d
+*.su
+
+# Linker / map outputs
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.a
+
+# Eclipse / CubeIDE workspace metadata (machine-specific)
+.metadata/
+
+# STM32CubeIDE auto-generated indexer cache
+.settings/org.eclipse.cdt.core.prefs
